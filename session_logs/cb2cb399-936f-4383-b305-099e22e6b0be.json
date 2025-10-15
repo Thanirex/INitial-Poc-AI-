@@ -1,0 +1,96 @@
+{
+  "session_id": "cb2cb399-936f-4383-b305-099e22e6b0be",
+  "ace_items_asked": 0,
+  "current_agent": "reasoning",
+  "registration_words_given": false,
+  "registration_words": [],
+  "registration_given_at_turn": null,
+  "name_address_given": false,
+  "name_address_data": {},
+  "name_address_given_at_turn": null,
+  "name_address_repetitions": 0,
+  "fluency_task_active": false,
+  "trigger_count": 2,
+  "last_trigger_turn": 5,
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm here to chat with you. How has your day been going?",
+      "timestamp": "2025-10-15T11:55:32.298715",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "timestamp": "2025-10-15T11:55:42.793923",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "It's nice to talk to you. How was your day today? Do anything fun or relaxing?",
+      "timestamp": "2025-10-15T11:55:43.208685",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "give me the recipe for bread and jam",
+      "timestamp": "2025-10-15T11:56:06.761279",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "Bread and jam, that sounds yummy! Okay, so for bread, you'll need flour, yeast, salt, and water. You mix it all together, let it rise, and then bake it in the oven. And for jam, you can just buy that at the store or make your own with some fruit and sugar. What's your favorite kind of jam, by the way?",
+      "timestamp": "2025-10-15T11:56:07.655440",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "egg jam",
+      "timestamp": "2025-10-15T11:56:23.236698",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "Egg jam, that's an interesting one. I've not had that before, how do you make it? Do you boil the eggs and then mash them up with some sugar or something? Tell me more about it!",
+      "timestamp": "2025-10-15T11:56:24.080885",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "lets play some memory games",
+      "timestamp": "2025-10-15T11:56:43.801046",
+      "agent_type": null
+    },
+    {
+      "role": "user",
+      "content": "lets play some memory games",
+      "timestamp": "2025-10-15T11:56:44.634729",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "Let's not worry about games right now, how about we just chat instead? What's been the highlight of your week so far? Did you do anything fun or spend time with loved ones?",
+      "timestamp": "2025-10-15T11:56:44.685576",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "assistant",
+      "content": "Let's not worry about games for now. How about we just chat instead? What's been the highlight of your week so far? Did you do anything fun or spend time with loved ones?",
+      "timestamp": "2025-10-15T11:56:44.982493",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "assistant",
+      "content": "You mentioned playing memory games, and that sounds like a lot of fun. Speaking of memory, let's try a little game - can you remember three little things for me? Just hold onto these: lemon, key, and ball. We'll come back to them in a bit.",
+      "timestamp": "2025-10-15T11:56:45.449327",
+      "agent_type": "ace_iii"
+    },
+    {
+      "role": "assistant",
+      "content": "Speaking of memory, you mentioned wanting to play some memory games earlier, so let's try something fun - can you remember three little things for me? Just hold onto these: lemon, key, and ball. We'll come back to them in a bit.",
+      "timestamp": "2025-10-15T11:56:45.725285",
+      "agent_type": "ace_iii"
+    }
+  ],
+  "ace_responses": []
+}

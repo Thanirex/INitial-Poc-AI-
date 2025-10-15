@@ -1,0 +1,37 @@
+EXAMPLE EVALUATION OUTPUT
+========================
+
+This is an example of what the evaluation output looks like when a user types /results.
+
+**Cognitive Insights Summary**
+
+Based on our conversation, here are some observations across different cognitive areas. Remember, this is just one snapshot and not a medical assessment.
+
+**Detailed Insights:**
+
+**Orientation:** You demonstrated good awareness of the current date and day. You correctly identified it as Wednesday, January 15th without hesitation. This shows strong orientation to time.
+
+**Registration:** You successfully acknowledged and initially encoded the three words (lemon, key, ball) when they were presented. The initial registration appeared intact.
+
+**Recall:** (Would appear here after recall test)
+
+**Memory - Conversational patterns:** During our chat, you mentioned occasionally losing track of days and park paths. This type of minor forgetfulness is very common and can be influenced by many factors like stress, sleep, or simply being busy. It's worth noting but not necessarily concerning on its own.
+
+**Recommendations:**
+
+- Continue engaging in regular activities like your daily walks, which are excellent for both physical and cognitive health
+- Keep having conversations and social interactions - they're great mental exercise
+- If you notice any changes in memory or thinking over time, it would be worth discussing with your doctor
+- Consider keeping a simple journal or calendar to help with tracking days if that's been tricky
+
+**Overall:**
+
+From our conversation today, you showed good cognitive engagement, clear communication, and appropriate awareness. The small memory notes you mentioned (forgetting park paths, losing track of days) are within the range of normal everyday experience. Continue monitoring over time, and maintain your healthy routines like daily walks.
+
+---
+
+⚠️ **IMPORTANT DISCLAIMER**
+
+This system is NOT a medical device and does NOT diagnose dementia or any medical condition.
+The insights provided are for informational purposes only and should not be considered medical advice.
+If you have concerns about cognitive health, please consult a qualified healthcare professional.

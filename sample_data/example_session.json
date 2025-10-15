@@ -1,0 +1,106 @@
+{
+  "session_id": "example-session-001",
+  "ace_items_asked": 2,
+  "current_agent": "reasoning",
+  "registration_words_given": true,
+  "registration_words": ["lemon", "key", "ball"],
+  "registration_given_at_turn": 3,
+  "name_address_given": false,
+  "name_address_data": {},
+  "name_address_given_at_turn": null,
+  "name_address_repetitions": 0,
+  "fluency_task_active": false,
+  "trigger_count": 2,
+  "last_trigger_turn": 5,
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm here to chat with you. How has your day been going?",
+      "timestamp": "2025-01-15T10:00:00",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "Hello! My day has been quite nice, thank you. I went for a walk this morning.",
+      "timestamp": "2025-01-15T10:00:30",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds lovely! Where did you go for your walk? I always think a morning walk is such a nice way to start the day.",
+      "timestamp": "2025-01-15T10:00:35",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "I walked around the park near my house. Though I have to say, I keep forgetting which path leads where!",
+      "timestamp": "2025-01-15T10:01:00",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "Parks can be tricky like that! Let's try something fun - can you remember three little things for me? Just hold onto these: lemon, key, and ball. We'll come back to them in a bit.",
+      "timestamp": "2025-01-15T10:01:10",
+      "agent_type": "ace_iii"
+    },
+    {
+      "role": "user",
+      "content": "Okay, lemon, key, ball. Got it!",
+      "timestamp": "2025-01-15T10:01:20",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "Perfect! So tell me, do you walk every day, or just when the weather's nice?",
+      "timestamp": "2025-01-15T10:01:25",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "I try to go most days. It's good for me. Though I sometimes lose track of what day it is!",
+      "timestamp": "2025-01-15T10:01:50",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "I know what you mean - days can blur together! Speaking of which, what day is today? I always have to check!",
+      "timestamp": "2025-01-15T10:02:00",
+      "agent_type": "ace_iii"
+    },
+    {
+      "role": "user",
+      "content": "It's Wednesday, January 15th.",
+      "timestamp": "2025-01-15T10:02:15",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "You're absolutely right! Mid-week already. Do you have any plans for the rest of the week?",
+      "timestamp": "2025-01-15T10:02:20",
+      "agent_type": "reasoning"
+    }
+  ],
+  "ace_responses": [
+    {
+      "domain": "registration",
+      "question": "Let's try something fun - can you remember three little things for me? Just hold onto these: lemon, key, and ball.",
+      "raw_response": "Okay, lemon, key, ball. Got it!",
+      "timestamp": "2025-01-15T10:01:20",
+      "context_snippet": "I walked around the park | can you remember three",
+      "flag": null,
+      "metadata": {
+        "words_given": ["lemon", "key", "ball"]
+      }
+    },
+    {
+      "domain": "orientation",
+      "question": "Speaking of which, what day is today? I always have to check!",
+      "raw_response": "It's Wednesday, January 15th.",
+      "timestamp": "2025-01-15T10:02:15",
+      "context_snippet": "lose track of what day | what day is today",
+      "flag": null,
+      "metadata": {}
+    }
+  ],
+  "last_screening_date": "2025-01-15T10:02:15"
+}

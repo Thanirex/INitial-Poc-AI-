@@ -1,0 +1,108 @@
+{
+  "session_id": "5e34134c-d5c8-4be6-9b88-a647f73aa85a",
+  "ace_items_asked": 0,
+  "current_agent": "reasoning",
+  "registration_words_given": false,
+  "registration_words": [],
+  "registration_given_at_turn": null,
+  "name_address_given": false,
+  "name_address_data": {},
+  "name_address_given_at_turn": null,
+  "name_address_repetitions": 0,
+  "fluency_task_active": false,
+  "trigger_count": 0,
+  "last_trigger_turn": null,
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm here to chat with you. How has your day been going?",
+      "timestamp": "2025-10-15T12:21:18.819294",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "Hello",
+      "timestamp": "2025-10-15T12:21:42.478243",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "It's nice to talk to you. How's your day been so far, anything fun happen?",
+      "timestamp": "2025-10-15T12:21:43.012036",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "I am great, I am feeling lonely",
+      "timestamp": "2025-10-15T12:21:59.718927",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "It can be tough to feel lonely. What do you like to do to lift your spirits when you're feeling that way? Do you have any favorite hobbies or things that bring you comfort?",
+      "timestamp": "2025-10-15T12:22:00.531874",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "no i didnt talk to anyone",
+      "timestamp": "2025-10-15T12:22:33.821087",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "It can be tough to feel lonely. What do you like to do to lift your spirits when you're feeling that way? Do you have any favorite hobbies or things that bring you comfort?",
+      "timestamp": "2025-10-15T12:22:34.554380",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "my son left me and went away",
+      "timestamp": "2025-10-15T12:22:58.593601",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "That can be really tough. It's hard when the people we love move away, isn't it? Do you get to talk to your son often, or is it hard to stay in touch?",
+      "timestamp": "2025-10-15T12:22:59.515332",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "ok",
+      "timestamp": "2025-10-15T12:23:18.300553",
+      "agent_type": null
+    },
+    {
+      "role": "user",
+      "content": "okay",
+      "timestamp": "2025-10-15T12:23:34.037739",
+      "agent_type": null
+    },
+    {
+      "role": "user",
+      "content": "dont you talk ?",
+      "timestamp": "2025-10-15T12:23:41.016687",
+      "agent_type": null
+    },
+    {
+      "role": "user",
+      "content": "hello?",
+      "timestamp": "2025-10-15T12:23:47.189887",
+      "agent_type": null
+    },
+    {
+      "role": "user",
+      "content": "are you ghosting me?",
+      "timestamp": "2025-10-15T12:24:07.558664",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "**Cognitive Insights Summary**\n\nGiven the limited information from this session, I'll provide insights based on the conversation patterns observed. - **Orientation:** Unfortunately, there's insufficient data to make any observations about awareness of time and place. - **Memory - Recall:** There's not enough information to comment on the ability to remember recently mentioned items.\n\n\n**Recommendations:**\n- Disclaimer:**\n\n\n\n⚠️ **IMPORTANT DISCLAIMER**\n\nThis system is NOT a medical device and does NOT diagnose dementia or any medical condition.\nThe insights provided are for informational purposes only and should not be considered medical advice.\nIf you have concerns about cognitive health, please consult a qualified healthcare professional.\n",
+      "timestamp": "2025-10-15T12:24:17.745903",
+      "agent_type": "evaluation"
+    }
+  ],
+  "ace_responses": []
+}

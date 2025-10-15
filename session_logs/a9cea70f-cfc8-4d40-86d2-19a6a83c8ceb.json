@@ -1,0 +1,24 @@
+{
+  "session_id": "a9cea70f-cfc8-4d40-86d2-19a6a83c8ceb",
+  "ace_items_asked": 0,
+  "current_agent": "reasoning",
+  "registration_words_given": false,
+  "registration_words": [],
+  "registration_given_at_turn": null,
+  "name_address_given": false,
+  "name_address_data": {},
+  "name_address_given_at_turn": null,
+  "name_address_repetitions": 0,
+  "fluency_task_active": false,
+  "trigger_count": 0,
+  "last_trigger_turn": null,
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm here to chat with you. How has your day been going?",
+      "timestamp": "2025-10-15T11:51:20.211944",
+      "agent_type": "reasoning"
+    }
+  ],
+  "ace_responses": []
+}

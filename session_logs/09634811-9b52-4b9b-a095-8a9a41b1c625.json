@@ -1,0 +1,88 @@
+{
+  "session_id": "09634811-9b52-4b9b-a095-8a9a41b1c625",
+  "ace_items_asked": 1,
+  "current_agent": "reasoning",
+  "registration_words_given": false,
+  "registration_words": [],
+  "registration_given_at_turn": null,
+  "name_address_given": true,
+  "name_address_data": {
+    "name": "Harry Barnes",
+    "address": "73 Orchard Close, Kingsbridge"
+  },
+  "name_address_given_at_turn": 3,
+  "name_address_repetitions": 1,
+  "fluency_task_active": false,
+  "trigger_count": 1,
+  "last_trigger_turn": 2,
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm here to chat with you. How has your day been going?",
+      "timestamp": "2025-10-15T11:40:46.766657",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "Hello I am super sad",
+      "timestamp": "2025-10-15T11:41:00.975419",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "I'm so sorry to hear that. Would you like to talk about what's been going on and how you're feeling? Sometimes sharing what's on your mind can help a bit.",
+      "timestamp": "2025-10-15T11:41:01.423438",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "So my friend came to meet me this morning but i forgot what his name was",
+      "timestamp": "2025-10-15T11:41:23.585185",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "That can be really frustrating and embarrassing. Did you manage to figure out his name later, or was it just one of those moments where it was on the tip of your tongue?",
+      "timestamp": "2025-10-15T11:41:24.451185",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "assistant",
+      "content": "Speaking of remembering names, let's try something a bit different. I'd like to introduce you to someone - their name is Harry Barnes, and they live at 73 Orchard Close, Kingsbridge. Can you repeat that back to me, just to make sure I got it right?",
+      "timestamp": "2025-10-15T11:41:25.272590",
+      "agent_type": "ace_iii"
+    },
+    {
+      "role": "user",
+      "content": "I think it was on my tip of my tongue, Harry Barnes and they live at 73 Orchard close, kingbridge",
+      "timestamp": "2025-10-15T11:42:18.398608",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "It can be really annoying when that happens, can't it? But it sounds like you have a good memory for details, like addresses and all that. So, what did you and your friend end up doing this morning, once you got past the whole name thing?",
+      "timestamp": "2025-10-15T11:42:19.319646",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "assistant",
+      "content": "**Cognitive Insights Summary**\n\n**Orientation:** No direct observations were made in this domain, as the conversation and ACE-III items did not explicitly assess awareness of time and place.\n\n**Memory - Recall:** No direct observati\n\n\n**Recommendations:**\n- Disclaimer:** This analysis is not intended to be taken as medical advice. The observations provided are based on a limited conversation session and ACE-III screening responses, and they should not be used to make any diagnoses or conclusions about cognitive health. For any concerns about cognitive health, it is essential to consult with a qualified healthcare professional.\n\n\n\n⚠️ **IMPORTANT DISCLAIMER**\n\nThis system is NOT a medical device and does NOT diagnose dementia or any medical condition.\nThe insights provided are for informational purposes only and should not be considered medical advice.\nIf you have concerns about cognitive health, please consult a qualified healthcare professional.\n",
+      "timestamp": "2025-10-15T11:42:35.419993",
+      "agent_type": "evaluation"
+    }
+  ],
+  "ace_responses": [
+    {
+      "domain": "anterograde",
+      "question": "Speaking of remembering names, let's try something a bit different. I'd like to introduce you to someone - their name is Harry Barnes, and they live at 73 Orchard Close, Kingsbridge. Can you repeat that back to me, just to make sure I got it right?",
+      "raw_response": "I think it was on my tip of my tongue, Harry Barnes and they live at 73 Orchard close, kingbridge",
+      "timestamp": "2025-10-15T11:42:18.399607",
+      "context_snippet": "Speaking of remembering names, let's try something | I think it was on my tip of my tongue, Harry Barne",
+      "flag": null,
+      "metadata": {
+        "phase": "introduction"
+      }
+    }
+  ],
+  "last_screening_date": "2025-10-15T11:42:18.399607"
+}

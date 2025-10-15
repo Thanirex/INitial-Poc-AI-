@@ -1,0 +1,66 @@
+{
+  "session_id": "f5996e33-abef-4cce-8e4e-71a664596f73",
+  "ace_items_asked": 0,
+  "current_agent": "reasoning",
+  "registration_words_given": false,
+  "registration_words": [],
+  "registration_given_at_turn": null,
+  "name_address_given": false,
+  "name_address_data": {},
+  "name_address_given_at_turn": null,
+  "name_address_repetitions": 0,
+  "fluency_task_active": false,
+  "trigger_count": 0,
+  "last_trigger_turn": null,
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hello! I'm here to chat with you. How has your day been going?",
+      "timestamp": "2025-10-15T11:10:57.025286",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "Hello",
+      "timestamp": "2025-10-15T11:11:07.437650",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "It's nice to talk to you. How's your day been so far? Did you do anything fun today?",
+      "timestamp": "2025-10-15T11:11:07.824528",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "I am sad today ",
+      "timestamp": "2025-10-15T11:11:20.310081",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "I'm so sorry to hear that. Would you like to talk about what's on your mind and why you're feeling sad today? Sometimes sharing what's bothering us can help a little bit.",
+      "timestamp": "2025-10-15T11:11:21.064942",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "user",
+      "content": "I forgot my freinds name yesterday who came to meet me",
+      "timestamp": "2025-10-15T11:11:40.812589",
+      "agent_type": null
+    },
+    {
+      "role": "assistant",
+      "content": "That can be really frustrating and embarrassing. Don't worry, it happens to all of us sometimes. We all forget things from time to time. Did you eventually remember your friend's name, or was it something that came to you later?",
+      "timestamp": "2025-10-15T11:11:41.630488",
+      "agent_type": "reasoning"
+    },
+    {
+      "role": "assistant",
+      "content": "That can be really tough. Let's try something to see how your memory is doing today. I'd like to give you a few words to remember, and we can come back to them later, okay? Let's try to have a bit of fun with it - can you remember these three little things for me: lemon, key, and ball?",
+      "timestamp": "2025-10-15T11:11:42.399502",
+      "agent_type": "ace_iii"
+    }
+  ],
+  "ace_responses": []
+}
